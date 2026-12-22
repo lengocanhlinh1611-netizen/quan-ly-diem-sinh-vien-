@@ -16,7 +16,7 @@ data = {
 
 df = pd.DataFrame(data)
 
-print("BẢNG ĐIỂM SINH VIÊN")
+st.title("QUẢN LÝ ĐIỂM SINH VIÊN")
 st.dataframe(df, use_container_width=True)
 
 # 3. Tính điểm tổng kết
