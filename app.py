@@ -27,8 +27,8 @@ df["Tong_ket"] = (
     + df["Cuoi_ky"] * 0.5
 )
 
-print("BẢNG ĐIỂM SAU KHI TÍNH TỔNG KẾT")
-display(df)
+st.subheader("BẢNG ĐIỂM SAU KHI TÍNH TỔNG KẾT")
+st.dataframe(df, use_container_width=True)
 
 # 4. Xếp loại sinh viên
 
@@ -45,7 +45,7 @@ def xep_loai(diem):
 df["Xep_loai"] = df["Tong_ket"].apply(xep_loai)
 
 print("BẢNG ĐIỂM VÀ XẾP LOẠI")
-display(df)
+st.dataframe(df, use_container_width=True)
 
 # 5. Thống kê
 
@@ -84,4 +84,3 @@ plt.ylim(0, 10)
 plt.xticks(rotation=45)
 
 plt.show()
-
